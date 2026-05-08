@@ -1,0 +1,23 @@
+PS C:\Users\Admin\OneDrive\Desktop\new projects\research agent> 
+ *  History restored 
+[SEARCHING]: How does quantum computing affect RSA encryption?
+Rule-Based Hallucination: 0.11
+RL Hallucination: 0.00
+
+Evaluating: How does CRISPR gene editing work?
+[SEARCHING]: What is CRISPR gene editing?
+[SEARCHING]: How does CRISPR gene editing target specific genes?
+[SEARCHING]: What is CRISPR gene editing?
+[SEARCHING]: How does CRISPR gene editing target specific genes?
+Rule-Based Hallucination: 0.10
+RL Hallucination: 0.07
+
+Evaluating: Explain the CAP theorem in distributed systems.
+Rule-Based Hallucination: 0.00
+RL Hallucination: 0.17
+
+========== FINAL COMPARISON ==========
+Total Queries: 3
+Rule-Based Avg Hallucination: 0.07
+RL Avg Hallucination: 0.08
+Improvement: -0.01

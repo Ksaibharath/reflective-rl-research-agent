@@ -1,0 +1,44 @@
+
+### Results for: What is RSA encryption?
+Title: RSA cryptosystem - Wikipedia
+Snippet: March 31, 2026 - In RSA-based cryptography, a user's private key—which can be used to sign messages, or decrypt messages sent to that user—is a pair of large prime numbers chosen at random and kept secret. A user's public key—which can be used to verify messages from the user, or encrypt messages so that only that user can decrypt them—is the product of the prime numbers.
+Link: https://en.wikipedia.org/wiki/RSA_cryptosystem
+
+Title: What is RSA? How does an RSA work? | Encryption Consulting
+Snippet: June 26, 2025 - RSA is a public-key encryption algorithm that uses an asymmetric encryption algorithm to encrypt data. RSA is the primary method of encrypting data-in-motion.
+Link: https://www.encryptionconsulting.com/education-center/what-is-rsa/
+
+Title: RSA Algorithm in Cryptography - GeeksforGeeks
+Snippet: July 23, 2025 - RSA(Rivest-Shamir-Adleman) Algorithm is an asymmetric or public-key cryptography algorithm which means it works on two different keys: Public Key and Private Key. The Public Key is used for encryption and is known to everyone, while the Private ...
+Link: https://www.geeksforgeeks.org/computer-networks/rsa-algorithm-cryptography/
+
+Title: RSA Encryption | CyberArk
+Snippet: September 26, 2025 - When the recipient receives the ... RSA encryption is a powerful tool to secure machine identities as it can verify the legitimacy of SSL/TLS certificates and prevent threats like man-in-the-middle attacks....
+Link: https://www.cyberark.com/what-is/rsa-encryption/
+
+Title: RSA Encryption: Definition, Architecture, Benefits & Use | Okta
+Snippet: June 3, 2025 - RSA encryption relies on few basic assets and quite a bit of math. ... Security relies on the assumption that it's impossible to determine the value of d. The math that sits behind these calculations is complex, but it would be familiar to any student of algebra.
+Link: https://www.okta.com/identity-101/rsa-encryption/
+
+
+### Results for: How does quantum computing affect RSA encryption?
+Title: How Quantum Computing Affects Cryptography
+Snippet: 1 month ago - Quantum computing poses a fundamental threat to widely used encryption systems including RSA, elliptic curve cryptography, and Diffie-Hellman key exchange, which secure everything from online banking to government communications, with algorithms like Shor’s algorithm capable of breaking these schemes exponentially faster than classical computers.
+Link: https://thequantuminsider.com/2026/04/06/how-quantum-computing-affects-cryptography/
+
+Title: Setting the Record Straight on Quantum Computing and RSA Encryption | RSA Blog
+Snippet: November 14, 2025 - Since RSA encryption is based, in part, on the computational difficulty of factoring large prime numbers, some have speculated that these techniques could be extrapolated to eventually break the algorithm.
+Link: https://www.rsa.com/resources/blog/zero-trust/setting-the-record-straight-on-quantum-computing-and-rsa-encryption/
+
+Title: Why Quantum Computers Can Break RSA But Not Lattice Cryptography
+Snippet: February 26, 2025 - Quantum computers completely change the game for encryption. They turn the factoring problem from “impossibly slow” to “instant” using Shor’s algorithm. Since RSA is based on factoring, it will eventually become obsolete.
+Link: https://www.linkedin.com/pulse/why-quantum-computers-can-break-rsa-lattice-timothy-hollebeek-vi8re
+
+Title: Chinese researchers break RSA encryption with a quantum computer | CSO Online
+Snippet: April 23, 2025 - The research team, led by Wang Chao from Shanghai University, found that D-Wave’s quantum computers can optimize problem-solving in a way that makes it possible to attack encryption methods such as RSA.
+Link: https://www.csoonline.com/article/3562701/chinese-researchers-break-rsa-encryption-with-a-quantum-computer.html
+
+Title: Will quantum computers break RSA encryption in 2023? | Kaspersky official blog
+Snippet: January 10, 2023 - So far, all experts have agreed that a quantum computer large enough to crack RSA would probably be built no sooner than around a few dozen decades. To factorize an integer 2048 bits long, which is usually used as an RSA key, the Shor algorithm needs to be run on a quantum computer with millions of qubits (quantum bits).
+Link: https://usa.kaspersky.com/blog/quantum-computers-and-rsa-2023/27605/
+

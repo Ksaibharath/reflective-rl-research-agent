@@ -1,0 +1,33 @@
+# Reflective Reinforcement-Learned Research Agent
+
+An autonomous research agent that integrates:
+
+- Multi-step planning
+- Dynamic tool use (web search)
+- Claim-level hallucination detection
+- Self-reflection and answer revision
+- Reinforcement learning for tool selection
+- Quantitative hallucination benchmarking
+
+This project explores how agentic AI systems can improve factual reliability using reflection and reinforcement learning.
+
+---
+
+## 🚀 Overview
+
+Large language models often generate plausible but unsupported claims (hallucinations).  
+This project builds a modular research agent that:
+
+1. Plans tasks
+2. Dynamically selects tools
+3. Verifies factual claims
+4. Detects hallucinations
+5. Revises answers through reflection
+6. Learns improved tool usage policies via reinforcement learning
+7. Benchmarks hallucination performance quantitatively
+
+The system demonstrates how agent architecture + evaluation + RL can improve reliability in autonomous AI systems.
+
+---
+
+## 🧠 System Architecture
